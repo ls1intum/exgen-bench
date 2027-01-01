@@ -274,7 +274,7 @@ docker compose exec survey survey link --admin
 ```
 
 Without a Traefik in front, reach the survey through `docker compose exec survey wget -qO- …`, or
-start a local `traefik:v3.7` on the `traefik` network.
+start a local `traefik:v3.8.3` on the `traefik` network.
 
 ## Upgrade to instrument version 4
 
