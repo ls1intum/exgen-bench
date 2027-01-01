@@ -19,7 +19,7 @@ bun run cli survey build tools/tier3-expert-rating/demo
 bun run survey:web
 docker run --detach --rm --name survey-db --publish 127.0.0.1:5432:5432 \
   --env POSTGRES_USER=survey --env POSTGRES_PASSWORD=survey --env POSTGRES_DB=survey \
-  postgres:18.6-alpine
+  postgres:18.7-alpine
 cd tools/tier3-expert-rating/server
 ./gradlew bootJar
 SURVEY_SECURE_COOKIES=false java -jar build/libs/survey.jar link --rater R1 --admin
