@@ -83,7 +83,7 @@ await exec([
   "POSTGRES_DB=survey",
   "--publish",
   `127.0.0.1:${database.port}:5432`,
-  "postgres:18.6-alpine",
+  "postgres:18.7-alpine",
 ]);
 const stopDatabase = () =>
   Bun.spawnSync(["docker", "rm", "--force", database.container], {
