@@ -27,3 +27,4 @@ jobs:
           scan source
           --lockfile=./bun.lock
           --lockfile=./requirements-validation.txt
+          --lockfile=./tools/tier3-expert-rating/server/gradle.lockfile

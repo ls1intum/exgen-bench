@@ -15,6 +15,10 @@ java {
 
 repositories { mavenCentral() }
 
+// Lets the dependency scan see what the server ships. After a dependency change, refresh it with
+// ./gradlew dependencies --configuration runtimeClasspath --write-locks
+configurations.runtimeClasspath { resolutionStrategy.activateDependencyLocking() }
+
 dependencies {
     implementation(platform(SpringBootPlugin.BOM_COORDINATES))
     implementation(libs.spring.boot.starter.webmvc)

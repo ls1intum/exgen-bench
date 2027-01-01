@@ -12,7 +12,7 @@ COPY . .
 RUN bun run survey:web
 
 # Eclipse Adoptium's official November 2026 security build fixes CVE-2026-114938.
-FROM eclipse-temurin:25.0.5.1_2-jdk-noble@sha256:c7eef3dfeb81468533ea48c67bddaa8c7ca916454259e4d0d734d12bcff8e125 AS java-base
+FROM eclipse-temurin:25.0.5.1_2-jdk-noble@sha256:4b8048a40721206a8880e8cd3a6a699fb3d94be4afb5c8ff587bbd8b303149a1 AS java-base
 RUN java --version | grep -F 'Temurin-25.0.5.1+2'
 
 # The server, built and unpacked so the JVM starts from plain jars.
